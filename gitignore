@@ -1,0 +1,6 @@
+node_modules/
+dist/
+InnoOutput/
+index.backup.html
+.env
+*.log

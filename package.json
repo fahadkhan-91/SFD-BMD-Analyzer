@@ -1,0 +1,40 @@
+{
+  "name": "sfd-bmd-analyzer",
+  "version": "1.0.0",
+  "description": "Shear Force and Bending Moment Diagram Analyzer",
+  "main": "main.js",
+  "author": "Muhammad Fahad Khan",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win --x64"
+  },
+  "build": {
+    "appId": "com.sfdanalyzer.app",
+    "productName": "SFD BMD Analyzer",
+    "win": {
+      "target": [
+        {"target": "nsis", "arch": ["x64"]},
+        {"target": "portable", "arch": ["x64"]}
+      ],
+      "icon": "icon.ico",
+      "signAndEditExecutable": false,
+      "sign": null
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "SFD BMD Analyzer"
+    },
+    "files": [
+      "index.html",
+      "main.js",
+      "package.json"
+    ]
+  },
+  "devDependencies": {
+    "electron": "^28.3.3",
+    "electron-builder": "^24.13.3"
+  }
+}
